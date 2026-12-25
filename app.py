@@ -284,7 +284,7 @@ Dieselbe Aussage ohne Grenze steht in Stück 1; mit Grenze ist sie an Mini-Insta
 
 **Gleichstandsregel und Spiegelbild.** Wählt Einfügen nach Split bei gleichen Split-Kosten die größere statt der kleineren Stelle, entsteht genau das Spiegelbild der Reihenfolge: Der Split ist richtungsunabhängig, also sind die Kandidaten gespiegelt gleich teuer, und die Regel wählt jeweils das Spiegelbild. Deshalb vertauschen sich die Werte von „Füllen bis voll“.
 
-**Literatur.** Der Split mit begrenzter Flotte (eine Schicht je Route) geht laut Sekundärquellen auf Prins (2004) zurück, eine Version in O(n) auf Vidal (2016); beide wurden nur auf Abstract-Ebene gesehen, die Demo übernimmt keine Zahl daraus. „Füllen bis voll“ ist Next-Fit auf einer festen Folge; Gütegarantien des Online-Packens werden hier nicht behauptet.
+**Literatur.** Nach Vidal (2016, *Computers & Operations Research* 69; gelesen: Autorenfassung arXiv 1508.02759) ist der Split ein kürzester Weg im Hilfsgraphen, mit Bellman in $O(n \bar b)$ ($\bar b$: mittlere Zahl zulässiger Routen je Startkunde; dort Beasley 1983 und Prins 2004 zugeschrieben); mit höchstens $B$ Routen wird die Rechnung je Route wiederholt, in $O(n B \bar b)$. Seine lineare Variante läuft ohne Flottengrenze in $O(n)$, mit Grenze in $O(nB)$. Die Demo rechnet die Bellman-Variante mit einer Schicht je Route. „Füllen bis voll“ ist Next-Fit auf einer festen Folge; Gütegarantien des Online-Packens werden hier nicht behauptet.
         """
     )
 
