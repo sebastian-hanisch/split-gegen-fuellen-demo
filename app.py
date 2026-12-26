@@ -85,6 +85,21 @@ Weiter unten: **🔬 Dieselbe Reihenfolge, drei Zerlegungen**, **🔬 Die Flotte
 """
 )
 
+# erklaerseite:einfach:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/teilen-oder-voll-fuellen-erklaert.json, nicht von Hand ändern)
+with st.expander("💬 In einfachen Worten"):
+    st.markdown(
+        """
+**Füllen bis voll** heißt: Ein Fahrzeug nimmt die Kunden der Reihe nach mit, und sobald der nächste nicht mehr passt, beginnt eine neue Tour. Der **Split** teilt dieselbe Reihenfolge dort, wo die Gesamtstrecke am kürzesten wird. Ohne Höchstzahl der Fahrzeuge ist er deshalb nie länger als das Füllen.
+
+Das Füllen braucht dafür so wenige Touren, wie diese Reihenfolge zulässt. Der Split darf auch mehr fahren. Liest man die Reihenfolge rückwärts, kann sich beim Füllen die Strecke ändern, beim Split nicht.
+
+Die Demo zeigt die Zerlegungen nebeneinander, dazu die Wirkung einer Höchstzahl von Fahrzeugen.
+
+[Ausführlich und verständlich erklärt, mit Fachteil](https://sebastianhanisch.net/teilen-oder-voll-fuellen-erklaert.html)
+        """
+    )
+# erklaerseite:einfach:end
+
 with st.expander("So zerlegen „Füllen bis voll“ und der Split", expanded=True):
     st.markdown(
         """
@@ -255,6 +270,24 @@ with st.expander("⚠️ Annahmen, Grenzen und bekannte Probleme"):
 st.markdown("---")
 
 with st.expander("📐 Mathematische Formulierung"):
+    # erklaerseite:lesehilfe:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/teilen-oder-voll-fuellen-erklaert.json, nicht von Hand ändern)
+    st.markdown(
+        r"""
+**Lesehilfe.** Gegeben sind ein Depot, Kunden mit Nachfragen, eine Kapazität und eine feste Reihenfolge aller Kunden. Gesucht ist die Zerlegung in höchstens $B$ aufeinanderfolgende Routen mit kleinster Gesamtlänge. Verglichen wird sie mit „Füllen bis voll“.
+
+| Symbol | Bedeutung |
+|---|---|
+| $\pi$, $\pi^{R}$ | Reihenfolge aller Kunden und dieselbe rückwärts gelesen |
+| $c(i, j)$ | Länge der Route, die die Kunden an den Stellen $i+1$ bis $j$ der Reihenfolge bedient |
+| $f_k(j)$ | kleinste Gesamtlänge für die ersten $j$ Kunden in genau $k$ Routen |
+| $\mathrm{Split}_B(\pi)$ | kleinste Gesamtlänge mit höchstens $B$ Routen |
+| $\mathrm{Fill}(\pi)$, $g(\pi)$ | Gesamtlänge und Routenzahl von „Füllen bis voll“ |
+| $m$ | Mindestroutenzahl: Gesamtnachfrage durch Kapazität, aufgerundet |
+
+[Schritt für Schritt erklärt, mit Herleitung und Literatur](https://sebastianhanisch.net/teilen-oder-voll-fuellen-erklaert.html#fachleute)
+        """
+    )
+    # erklaerseite:lesehilfe:end
     st.markdown(
         r"""
 **Lesehilfe.** Wie in Stück 1 und 2: Ein Depot $0$, Kunden $1, \dots, n$ mit Nachfragen $q_i$, Kapazität $Q$, euklidische Entfernungen. Eine Riesentour $\pi$ ist eine Reihenfolge aller Kunden.
