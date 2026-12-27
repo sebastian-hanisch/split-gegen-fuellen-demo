@@ -1,7 +1,6 @@
 # Split gegen Füllen bis voll – Streamlit-Demo
 
-<!-- TODO nach dem Deploy: direkt hierher den Live-Link setzen (Leerzeile davor und danach):
-**[→ Demo live ausprobieren](https://sebastianhanisch-split-gegen-fuellen-demo.streamlit.app/)** -->
+**[→ Demo live ausprobieren](https://sebastianhanisch-split-gegen-fuellen-demo.streamlit.app/)**
 
 Drittes Stück der **Tourenbildung**-Linie in der „Konzepte“-Reihe für die Website „Sebastian Hanisch – Operations Research und Machine Learning“ (Verfahren: **Riesentour und Split**, ein Verfahren mit wachsendem Beispiel). Stück 1 ([riesentour-split-demo](https://github.com/sebastian-hanisch/riesentour-split-demo)) zeigt, dass eine Reihenfolge aller Kunden genügt, weil der **Split** sie optimal in Routen zerlegt; Stück 2 ([riesentouren-erzeugen-demo](https://github.com/sebastian-hanisch/riesentouren-erzeugen-demo)) baut solche Reihenfolgen. Dieses Stück vergleicht den Split auf derselben Reihenfolge mit **„Füllen bis voll“** (Next-Fit) und fragt, was eine **Flottengrenze** kostet.
 
